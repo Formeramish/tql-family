@@ -1,0 +1,11 @@
+<svg width="120" height="80" viewBox="0 0 120 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="40" y="0" width="40" height="40" rx="8" fill="#0B1F36"/>
+  <rect x="48" y="18" width="4" height="12" rx="1" fill="#D4A437"/>
+  <rect x="54" y="14" width="4" height="16" rx="1" fill="#19B8A6"/>
+  <rect x="60" y="10" width="4" height="20" rx="1" fill="#D4A437"/>
+  <rect x="66" y="16" width="4" height="14" rx="1" fill="#12715B"/>
+  <line x1="46" y1="30" x2="74" y2="30" stroke="#D4A437" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="60" cy="6" r="2.5" fill="#D4A437"/>
+  <text x="60" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0B1F36"><tspan fill="#D4A437">TQL</tspan> Family</text>
+  <text x="60" y="68" text-anchor="middle" font-family="system-ui, sans-serif" font-size="7" fill="#6B7280">Family of Companies</text>
+</svg>

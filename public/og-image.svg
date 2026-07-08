@@ -1,0 +1,11 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0B1F36"/>
+  <rect x="80" y="200" width="80" height="230" rx="8" fill="#D4A437" opacity="0.9"/>
+  <rect x="180" y="160" width="80" height="270" rx="8" fill="#19B8A6" opacity="0.9"/>
+  <rect x="280" y="120" width="80" height="310" rx="8" fill="#D4A437"/>
+  <rect x="380" y="180" width="80" height="250" rx="8" fill="#12715B" opacity="0.9"/>
+  <line x1="60" y1="430" x2="480" y2="430" stroke="#D4A437" stroke-width="4"/>
+  <text x="560" y="280" font-family="system-ui, sans-serif" font-size="72" font-weight="700" fill="#FAFAF7"><tspan fill="#D4A437">TQL</tspan> Family</text>
+  <text x="560" y="340" font-family="system-ui, sans-serif" font-size="28" fill="#FAFAF7" opacity="0.8">Building Companies That Help Other Companies Grow.</text>
+  <text x="560" y="400" font-family="system-ui, sans-serif" font-size="20" fill="#19B8A6">Leadership · Technology · Acquisition · Equipment</text>
+</svg>

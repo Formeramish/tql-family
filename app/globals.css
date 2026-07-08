@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #FAFAF7;
+  --foreground: #1F2937;
+  --navy: #0B1F36;
+  --charcoal-slate: #2F3742;
+  --tql-gold: #D4A437;
+  --software-teal: #19B8A6;
+  --acquisition-emerald: #12715B;
+  --equipment-bronze: #B36B2C;
+  --soft-blue: #EEF7FA;
+  --deep-ink: #07111F;
+  --card: #ffffff;
+  --card-border: rgba(11, 31, 54, 0.08);
+  --muted: #6B7280;
+}
+
+.dark {
+  --background: #07111F;
+  --foreground: #E5E7EB;
+  --card: #0B1F36;
+  --card-border: rgba(212, 164, 55, 0.12);
+  --muted: #9CA3AF;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy: var(--navy);
+  --color-charcoal-slate: var(--charcoal-slate);
+  --color-tql-gold: var(--tql-gold);
+  --color-software-teal: var(--software-teal);
+  --color-acquisition-emerald: var(--acquisition-emerald);
+  --color-equipment-bronze: var(--equipment-bronze);
+  --color-soft-blue: var(--soft-blue);
+  --color-deep-ink: var(--deep-ink);
+  --color-card: var(--card);
+  --color-card-border: var(--card-border);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-dm-sans);
+  --font-display: var(--font-instrument-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(212, 164, 55, 0.25);
+  color: var(--navy);
+}
+
+.dark ::selection {
+  color: #fff;
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #132d4a 50%, var(--charcoal-slate) 100%);
+}
+
+.gradient-gold {
+  background: linear-gradient(135deg, var(--tql-gold) 0%, #e8c05a 100%);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, var(--tql-gold) 0%, #f0d078 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--card-border);
+}
+
+.dark .glass-card {
+  background: rgba(11, 31, 54, 0.6);
+}
+
+.ecosystem-line {
+  stroke-dasharray: 8 4;
+  animation: dash 20s linear infinite;
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ecosystem-line {
+    animation: none;
+  }
+}
